@@ -1,0 +1,5 @@
+Write a menu-driven Java program to develop a Travel Booking System that allows customers to view available destinations, book trips, view booking details, and cancel bookings.
+
+The program should display four destinations (Goa, Manali, Kerala, and Jaipur) along with their prices. The customer should be able to enter their name, select a destination, and enter the number of persons. The system should calculate the total booking amount based on the selected destination and number of persons.
+
+The program should also allow customers to view their booking details and cancel an existing booking. Appropriate validation should be performed for invalid destination choices and the number of persons. The menu should continue displaying until the user selects the Exit option.
